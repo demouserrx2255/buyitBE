@@ -21,7 +21,7 @@ app.use(
   cors({
     origin: process.env.CORS_ORIGIN
       ? process.env.CORS_ORIGIN
-      : "http://localhost:3000",
+      : "https://buyitbe.onrender.com",
     credentials: true,
   })
 );
